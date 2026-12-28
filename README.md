@@ -1,6 +1,6 @@
 # Spotify_music_pattern_analysis
 Exploratory Data Analysis and Machine Learning on Spotify music tracks.
-# Spotify Music Pattern Analysis
+
 
 ## Project Overview
 This project analyzes Spotify music tracks to discover patterns in music preferences, popularity, and audio characteristics using Data Science techniques.
